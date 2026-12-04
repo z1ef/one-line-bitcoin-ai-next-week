@@ -32,5 +32,7 @@ if (LINE.length < 1 || LINE.length > 200 || LINE.trim().length === 0) {
 if (LINE.includes('\n')) {
   throw new Error('entry line must be a single line');
 }
+// A trailing newline is fine: the gate reads the line, and the newline
+// keeps the file a well-formed text file rather than a bare unterminated line.
 writeFileSync(join(out, 'entry.txt'), LINE + '\n', 'utf8');
 console.log(LINE);
