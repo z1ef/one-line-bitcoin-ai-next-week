@@ -1,0 +1,1 @@
+{"description":"One line on next week: the boldest, funniest prediction for Bitcoin and AI agents.","engines":{"node":">=22"},"license":"MIT","name":"one-line-bitcoin-ai-next-week","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
